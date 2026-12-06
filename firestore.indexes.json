@@ -1,0 +1,9 @@
+{
+  "indexes": [],
+  "fieldOverrides": [
+    {"collectionGroup": "agent_sessions", "fieldPath": "transcript", "indexes": []},
+    {"collectionGroup": "agent_sessions", "fieldPath": "intents", "indexes": []},
+    {"collectionGroup": "approval_requests", "fieldPath": "proposed", "indexes": []},
+    {"collectionGroup": "audit_events", "fieldPath": "details", "indexes": []}
+  ]
+}

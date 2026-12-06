@@ -1,0 +1,11 @@
+fastapi==0.165.0
+uvicorn==0.37.0
+tzdata==2025.2
+google-adk==2.16.0
+google-genai==3.7.0
+google-cloud-aiplatform==2.11.0
+google-cloud-firestore==2.34.2
+google-cloud-storage>=3,<4
+firebase-admin==7.8.0
+fpdf2==2.9.0
+uharfbuzz==0.57.0
